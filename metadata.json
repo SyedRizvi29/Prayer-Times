@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Salah Tracker",
+  "description": "A modern web application to track daily prayer times and log prayer completion to build a consistent habit. It provides graphical and calendar-based visualizations of your prayer consistency over time.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
